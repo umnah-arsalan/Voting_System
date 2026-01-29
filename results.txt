@@ -1,0 +1,10 @@
+===== VOTING RESULTS =====
+
+ID     Name                 Votes 
+-------------------------------
+1      Imran Khan           1     
+2      Shahbaz Sharif       1     
+3      Asif Zardari         1     
+4      Maryam Nawaz         1     
+5      Bilawal Bhutto       1     
+6      Nawaz Sharif         1     
