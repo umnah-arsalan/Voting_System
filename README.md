@@ -1,5 +1,5 @@
 # Voting_System
-Our system will: 
+My system can: 
 1. Register candidates
 2. Allow voting
 3. Prevent duplicate voting
